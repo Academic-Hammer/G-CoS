@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.csv
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Data files (not for public release)
+data/*.csv
+data/*.json
+data/*.tsv
+
+# Model outputs
+outputs/
+outputs/**
+
+# Environment variables / secrets
+.env
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+secrets.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
